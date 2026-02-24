@@ -1,0 +1,66 @@
+body{
+font-family: Arial;
+background: linear-gradient(to right, #e0f2fe, #fce7f3);
+padding:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 0 15px gray;
+}
+
+.foto{
+width:150px;
+border-radius:50%;
+}
+
+progress{
+width:100%;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:10px;
+}
+
+th, td{
+border:1px solid black;
+padding:8px;
+text-align:center;
+}
+
+.highlight{
+background:yellow;
+font-weight:bold;
+}
+
+.btn{
+display:inline-block;
+padding:8px 15px;
+background:#3b82f6;
+color:white;
+text-decoration:none;
+border-radius:8px;
+margin-top:10px;
+}
+
+.motto{
+position:relative;
+white-space:nowrap;
+animation:jalan 10s linear infinite;
+}
+
+@keyframes jalan{
+from{right:-100%;}
+to{right:100%;}
+}
+
+.foto {
+    width: 150px;
+    border-radius: 50%;
+    display: block;
+    margin: 10px 0;
+}
